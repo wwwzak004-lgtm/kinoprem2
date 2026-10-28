@@ -77,10 +77,9 @@ let userState = {};
 
 // Tariflar ro'yxati
 const TARIFFS = {
-    '1_day': { name: '1-kunlik', price: '7 000 so\'m', days: 1 },
     '1_week': { name: '1-haftalik', price: '15 000 so\'m', days: 7 },
-    '1_month': { name: '1-oylik', price: '30 000 so\'m', days: 30 },
-    'vip': { name: 'VIP (Cheksiz)', price: '45 000 so\'m', days: null }
+    '1_month': { name: '1-oylik', price: '35 000 so\'m', days: 30 },
+    'vip': { name: 'VIP-tarif (Cheksiz)', price: '45 000 so\'m', days: null }
 };
 
 // 4. Yordamchi funksiyalar
@@ -142,10 +141,9 @@ async function checkUserPremium(user) {
 // Tariflar klaviaturasini yaratish
 function getTariffKeyboard() {
     return Markup.inlineKeyboard([
-        [Markup.button.callback("1-kunlik — 7 000 so'm", "tariff_1_day")],
         [Markup.button.callback("1-haftalik — 15 000 so'm", "tariff_1_week")],
-        [Markup.button.callback("1-oylik — 30 000 so'm", "tariff_1_month")],
-        [Markup.button.callback("👑 VIP (Cheksiz) — 45 000 so'm", "tariff_vip")]
+        [Markup.button.callback("1-oylik — 35 000 so'm", "tariff_1_month")],
+        [Markup.button.callback("👑 VIP-tarif (Cheksiz) — 45 000 so'm", "tariff_vip")]
     ]);
 }
 
